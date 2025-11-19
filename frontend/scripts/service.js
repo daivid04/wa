@@ -9,7 +9,8 @@ import { loadSideBar } from "./componets/side_bar.js";
 import { loadHeader } from "./componets/header.js";
 import { showSuccess, showError, showWarning } from "./utils/notification.js";
 
-const API_BASE_URL = 'http://127.0.0.1:8000/api/v1';
+const API_BASE_URL = 'https://taller-diego.onrender.com/api/v1';
+
 
 // ========== MENÚ MÓVIL PARA SERVICIOS ==========
 function loadServiceMobileMenu() {

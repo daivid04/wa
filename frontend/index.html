@@ -7,9 +7,9 @@
     <title>Taller de Mecánica Diego</title>
 
     <!-- Hojas de estilo CSS -->
-    <link rel="stylesheet" href="../styles/css/main.css"> <!-- Estilos del dashboard -->
-    <link rel="stylesheet" href="../styles/css/side_bar.css"> <!-- Estilos del menú lateral -->
-    <link rel="stylesheet" href="../styles/css/header.css"> <!-- Estilos del encabezado -->
+    <link rel="stylesheet" href="styles/css/main.css"> <!-- Estilos del dashboard -->
+    <link rel="stylesheet" href="styles/css/side_bar.css"> <!-- Estilos del menú lateral -->
+    <link rel="stylesheet" href="styles/css/header.css"> <!-- Estilos del encabezado -->
 </head>
 
 <body>
@@ -39,21 +39,21 @@
                 <article class="card">
                     <h3>Productos en inventario</h3>
                     <p><!-- Los datos se cargan dinámicamente desde main.js --></p>
-                    <a href="#">Ver inventario <img src="../assets/icons/right-arrow.png" alt="" class="arrow"></a>
+                    <a href="#">Ver inventario <img src="assets/icons/right-arrow.png" alt="" class="arrow"></a>
                 </article>
 
                 <!-- Tarjeta: Total de ventas recientes -->
                 <article class="card">
                     <h3>Ventas recientes</h3>
                     <p>$250.000</p>
-                    <a href="#">Ver reporte <img src="../assets/icons/right-arrow.png" alt="" class="arrow"></a>
+                    <a href="#">Ver reporte <img src="assets/icons/right-arrow.png" alt="" class="arrow"></a>
                 </article>
 
                 <!-- Tarjeta: Servicios activos (se carga dinámicamente) -->
                 <article class="card">
                     <h3>Servicios activos</h3>
                     <p><!-- Los datos se cargan dinámicamente desde main.js --></p>
-                    <a href="#">Gestionar <img src="../assets/icons/right-arrow.png" alt="" class="arrow"></a>
+                    <a href="#">Gestionar <img src="assets/icons/right-arrow.png" alt="" class="arrow"></a>
                 </article>
             </section>
 
@@ -78,7 +78,7 @@
                     <ul class="list-recent-activities">
                         <!-- Actividad 1: Servicio completado -->
                         <li class="item-recent-activities">
-                            <img src="../assets/icons/checked.svg" alt="" class="checked">
+                            <img src="assets/icons/checked.svg" alt="" class="checked">
                             <div class="item-recent-activities-text">
                                 <p>Se completó el servicio de "Cambio de Frenos" para Juan Pérez.</p>
                                 <time datetime="2025-11-03T12:00">Hace 2 horas</time>
@@ -87,7 +87,7 @@
 
                         <!-- Actividad 2: Producto añadido al inventario -->
                         <li class="item-recent-activities">
-                            <img src="../assets/icons/checked.svg" alt="" class="checked">
+                            <img src="assets/icons/checked.svg" alt="" class="checked">
                             <div class="item-recent-activities-text">
                                 <p>Se añadió "Aceite Sintético 5W-30" al inventario.</p>
                                 <time datetime="2025-11-03T07:00">Hace 5 horas</time>
@@ -96,7 +96,7 @@
 
                         <!-- Actividad 3: Nuevo servicio programado -->
                         <li class="item-recent-activities">
-                            <img src="../assets/icons/checked.svg" alt="" class="checked">
+                            <img src="assets/icons/checked.svg" alt="" class="checked">
                             <div class="item-recent-activities-text">
                                 <p>Nuevo servicio programado para María López: "Revisión de motor".</p>
                                 <time datetime="2025-11-02">Ayer</time>
@@ -110,18 +110,18 @@
 
     <!-- Script para cargar dinámicamente el menú lateral -->
     <script type="module">
-        import { loadSideBar } from '../scripts/componets/side_bar.js';
+        import { loadSideBar } from './scripts/componets/side_bar.js';
         document.getElementById('side-bar').innerHTML = loadSideBar();
     </script>
 
     <!-- Script para cargar dinámicamente el encabezado -->
     <script type="module">
-        import { loadHeader } from '../scripts/componets/header.js';
+        import { loadHeader } from './scripts/componets/header.js';
         document.getElementById('header').innerHTML = loadHeader();
     </script>
 
     <!-- Script principal: maneja DOM y carga datos dinámicos desde data-manager.js -->
-    <script type="module" src="../scripts/main.js"></script>
+    <script type="module" src="./scripts/main.js"></script>
 </body>
 
 </html>
